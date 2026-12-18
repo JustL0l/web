@@ -1,0 +1,659 @@
+body {
+    color: #424242;
+    box-sizing: border-box;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    width: auto;
+    background-color: #FFFFFF;
+    font-family: Arial, sans-serif;
+    font-size: 1vw;
+}
+
+.page_main {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+button {
+    box-sizing: border-box;
+    border: 0;
+    background-color: transparent;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:focus-visible {
+    box-sizing: border-box;
+    outline: 0.2vw solid #245852;
+    outline-offset: 0.2vw;
+}
+
+img {
+    box-sizing: border-box;
+    display: block;
+    max-width: 100%;
+}
+
+.site_header {
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    width: 100vw;
+    align-self: center;
+    background-color: #FFFFFF;
+}
+
+.header_wrap {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 72vw;
+    height: 5vw;
+}
+
+.header_left {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 45vw;
+}
+
+.logo {
+    color: #01996D;
+    box-sizing: border-box;
+    font-family: Georgia, serif;
+    font-size: 1.8vw;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.main_nav {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 32vw;
+}
+
+.nav_link {
+    color: #292929;
+    box-sizing: border-box;
+    display: block;
+    font-size: 1vw;
+    cursor: pointer;
+}
+
+.account_nav {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    width: 15vw;
+}
+
+.account_space {
+    box-sizing: border-box;
+    width: 1.4vw;
+}
+
+.sign_in {
+    color: #292929;
+    box-sizing: border-box;
+    display: block;
+    font-size: 1vw;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.trial_link {
+    color: #FFFFFF;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 9.5vw;
+    height: 2.7vw;
+    border-radius: 0.2vw;
+    background-color: #01996D;
+    font-size: 0.9vw;
+    cursor: pointer;
+}
+
+.hero {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: 52vw;
+    align-self: center;
+    background-image: url("1Woman.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.hero_image {
+    box-sizing: border-box;
+    display: block;
+    width: 0;
+    height: 0;
+}
+
+.hero_wrap {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    width: 84vw;
+}
+
+.hero_copy {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    width: 28vw;
+    height: 22vw;
+}
+
+.hero_title {
+    color: #01996D;
+    box-sizing: border-box;
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 3.2vw;
+    font-weight: bold;
+}
+
+.hero_text {
+    color: #424242;
+    box-sizing: border-box;
+    display: block;
+    width: 21vw;
+    font-size: 0.9vw;
+}
+
+.primary_link {
+    color: #FFFFFF;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 11vw;
+    height: 2.9vw;
+    border-radius: 0.2vw;
+    background-color: #01996D;
+    font-size: 0.8vw;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.how_section {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100vw;
+    align-self: center;
+    background-color: #FFFFFF;
+}
+
+.how_top_space {
+    box-sizing: border-box;
+    width: 100%;
+    height: 12vh;
+}
+
+.content_wrap {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 72vw;
+}
+
+.how_intro {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 72vw;
+}
+
+.how_heading {
+    box-sizing: border-box;
+    display: block;
+    width: 32vw;
+}
+
+.section_kicker {
+    color: #424242;
+    box-sizing: border-box;
+    display: block;
+    font-size: 1.1vw;
+}
+
+.section_title {
+    color: #01996D;
+    box-sizing: border-box;
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 2.8vw;
+    font-weight: bold;
+}
+
+.how_description {
+    color: #424242;
+    box-sizing: border-box;
+    display: block;
+    width: 36vw;
+    font-size: 0.9vw;
+}
+
+.steps_space {
+    box-sizing: border-box;
+    height: 6vw;
+}
+
+.steps {
+    box-sizing: border-box;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    width: 72vw;
+}
+
+.step_card {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    width: 26%;
+}
+
+.step_offset_2 {
+    box-sizing: border-box;
+    height: 13.5vw;
+}
+
+.step_offset_3 {
+    box-sizing: border-box;
+    height: 2.8vw;
+}
+
+.step_heading {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    height: 7.4vw;
+}
+
+.step_number {
+    color: #CDEAE3;
+    box-sizing: border-box;
+    display: block;
+    width: 4.5vw;
+    font-family: Georgia, serif;
+    font-size: 6vw;
+    white-space: nowrap;
+}
+
+.step_title {
+    color: #000000;
+    box-sizing: border-box;
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 1vw;
+    font-weight: bold;
+}
+
+.step_text_space {
+    box-sizing: border-box;
+    height: 1vw;
+}
+
+.step_text {
+    color: #424242;
+    box-sizing: border-box;
+    display: block;
+    font-size: 0.8vw;
+}
+
+.step_image_space {
+    box-sizing: border-box;
+    height: 1.5vw;
+}
+
+.step_image {
+    box-sizing: border-box;
+    width: 100%;
+    height: auto;
+    border-radius: 0.5vw;
+}
+
+.how_bottom_space {
+    box-sizing: border-box;
+    width: 100%;
+    height: 9vh;
+}
+
+.story_section {
+    color: #FFFFFF;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    align-self: center;
+    height: 46vw;
+    background-color: #245852;
+}
+
+.story_wrap {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 77vw;
+}
+
+.story_copy {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    width: 30vw;
+}
+
+.story_title {
+    color: #FFFFFF;
+    box-sizing: border-box;
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 2.8vw;
+    font-weight: bold;
+}
+
+.story_title_space {
+    box-sizing: border-box;
+    height: 1.4vw;
+}
+
+.story_text {
+    color: #FFFFFF;
+    box-sizing: border-box;
+    display: block;
+    font-size: 1.1vw;
+}
+
+.story_text_space {
+    box-sizing: border-box;
+    height: 1.8vw;
+}
+
+.story_media {
+    box-sizing: border-box;
+    width: 45vw;
+    overflow: hidden;
+    border-radius: 0.5vw;
+    background-color: #000000;
+}
+
+.story_image {
+    box-sizing: border-box;
+    width: 100%;
+    height: auto;
+}
+
+.product_section {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100vw;
+    align-self: center;
+    background-color: #FFFFFF;
+}
+
+.product_top_space {
+    box-sizing: border-box;
+    width: 100%;
+    height: 8vw;
+}
+
+.product_wrap {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 71vw;
+}
+
+.product_art {
+    box-sizing: border-box;
+    display: flex;
+    align-items: flex-end;
+    width: 37vw;
+    height: 34.5vw;
+    background-image: url("4Woman.png");
+    background-repeat: no-repeat;
+    background-position: right top;
+    background-size: 34vw auto;
+}
+
+.product_image {
+    box-sizing: border-box;
+    display: block;
+    width: 0;
+    height: 0;
+}
+
+.custom_card {
+    color: #000000;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 16vw;
+    border: 1px solid #C4C4C4;
+    border-radius: 0.2vw;
+    background-color: #FFFFFF;
+    text-align: center;
+}
+
+.card_top_space {
+    box-sizing: border-box;
+    height: 1.2vw;
+}
+
+.custom_label {
+    color: #000000;
+    box-sizing: border-box;
+    display: block;
+    width: 82%;
+    font-size: 0.7vw;
+}
+
+.card_rule_space {
+    box-sizing: border-box;
+    height: 0.6vw;
+}
+
+.card_rule {
+    box-sizing: border-box;
+    width: 82%;
+    height: 1px;
+    background-color: #C4C4C4;
+}
+
+.card_avatar_space {
+    box-sizing: border-box;
+    height: 0.8vw;
+}
+
+.custom_avatar {
+    box-sizing: border-box;
+    width: 2.7vw;
+    height: 2.7vw;
+    border-radius: 50%;
+}
+
+.custom_name_space {
+    box-sizing: border-box;
+    height: 0.8vw;
+}
+
+.custom_name {
+    color: #000000;
+    box-sizing: border-box;
+    display: block;
+    font-size: 0.6vw;
+}
+
+.custom_title_space {
+    box-sizing: border-box;
+    height: 0.8vw;
+}
+
+.custom_title {
+    color: #000000;
+    box-sizing: border-box;
+    display: block;
+    width: 90%;
+    font-family: Georgia, serif;
+    font-size: 0.8vw;
+    font-weight: bold;
+}
+
+.custom_list_space {
+    box-sizing: border-box;
+    height: 1.1vw;
+}
+
+.custom_list {
+    color: #000000;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 82%;
+    font-size: 0.6vw;
+    text-align: left;
+}
+
+.custom_item {
+    box-sizing: border-box;
+    display: block;
+}
+
+.custom_item_space {
+    box-sizing: border-box;
+    height: 0.9vw;
+}
+
+.card_bottom_space {
+    box-sizing: border-box;
+    height: 1.2vw;
+}
+
+.product_copy {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    width: 31vw;
+}
+
+.product_kicker_space {
+    box-sizing: border-box;
+    height: 0.6vw;
+}
+
+.product_title {
+    color: #01996D;
+    box-sizing: border-box;
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 2.3vw;
+    font-weight: bold;
+}
+
+.product_title_space {
+    box-sizing: border-box;
+    height: 1vw;
+}
+
+.product_text {
+    color: #424242;
+    box-sizing: border-box;
+    display: block;
+    width: 29vw;
+    font-size: 0.8vw;
+}
+
+.product_text_space {
+    box-sizing: border-box;
+    height: 1.5vw;
+}
+
+.product_bottom_space {
+    box-sizing: border-box;
+    width: 100%;
+    height: 6vw;
+}
+
+.site_footer {
+    color: #FFFFFF;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    align-self: center;
+    height: 36vh;
+    background-color: #245852;
+}
+
+.footer_wrap {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    width: 72vw;
+}
+
+.footer_logo {
+    color: #FFFFFF;
+    box-sizing: border-box;
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 1.5vw;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.footer_logo_space {
+    box-sizing: border-box;
+    height: 2.2vw;
+}
+
+.footer_nav {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.footer_link {
+    color: #FFFFFF;
+    box-sizing: border-box;
+    display: block;
+    font-size: 0.9vw;
+    cursor: pointer;
+}
+
+.footer_link_space {
+    box-sizing: border-box;
+    height: 1.9vw;
+}
